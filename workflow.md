@@ -1,5 +1,7 @@
 # Creative AI Workflow
 
+> Original template by [og5412](https://github.com/og5412/ai-that-creates-what-you-love). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en).
+
 **Learn my taste from me.** Start with my brief and any preferences I have already confirmed. Leave everything else about my taste open. Examples in this guide, another person's choices and your own suggestions are never evidence of what I like. I choose what to keep, what to change and when a piece is ready.
 
 **Apply this workflow to each task as it arises.** If I ask you to fill gaps while research continues, check what each task involves. Before proposing or building an interface, interaction, animation or other visual design, consult my relevant references and approved decisions. This includes changes made in code. Start with the first open decision and pause where my approval is required. Keep unrelated research moving.

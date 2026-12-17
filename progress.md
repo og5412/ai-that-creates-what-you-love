@@ -1,5 +1,7 @@
 # Progress — [project name]
 
+> Original template by [og5412](https://github.com/og5412/ai-that-creates-what-you-love). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en).
+
 Use one private copy per project. This file works on its own or alongside a creative workflow. The project owner chooses who can edit. Any assistant can take either role.
 
 ## Now

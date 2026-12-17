@@ -110,3 +110,7 @@ The outgoing editor updates the file and stops. The incoming editor reads the cu
 This is a set of instructions and a portable template. It does not train model weights, monitor websites in the background or connect AI services automatically. Reference updates occur when you share material or request a review. Persistent recall depends on access to your saved notes.
 
 Keep personal references, working drafts and decisions in a private location. To share this method with someone else, send the blank workflow and optional progress template. Their own references and decisions will shape their experience. Approval of a draft and authorization to publish are separate decisions.
+
+## License
+
+The two text templates, [workflow.md](workflow.md) and [progress.md](progress.md), are by [og5412](https://github.com/og5412/ai-that-creates-what-you-love) and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). That license does not cover the demo video, diagrams or other assets. See [Template license](TEMPLATE-LICENSE.md).
