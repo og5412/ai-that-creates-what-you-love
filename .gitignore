@@ -1,0 +1,8 @@
+# Only the public guide templates and diagram belong in this repository.
+*
+!.gitignore
+!README.md
+!workflow.md
+!progress.md
+!workflow.png
+!workflow.svg
