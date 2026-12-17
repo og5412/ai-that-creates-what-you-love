@@ -8,6 +8,14 @@ Two people can save the same film poster for entirely different reasons. One lov
 
 [Start with the workflow](workflow.md) · [Add progress sharing](progress.md)
 
+## Two CD covers, one month apart
+
+In this 44-second film, a designer shares a website, a poster and a clip. Watch how the assistant sorts those references and uses three decisions from *TIDE* to shape the first draft of *LUNA*.
+
+https://github.com/user-attachments/assets/d4a67410-438a-496a-af32-a0f74b9f822d
+
+[Download the film in 1080p (MP4, 70 MB)](https://github.com/og5412/ai-that-creates-what-you-love/releases/download/v1.0.5/CreativeAI_CD_1920x1080_v04.mp4)
+
 ## An aesthetic circle with a movable boundary
 
 Imagine your current taste as a circle. Its center represents familiar choices. Its edge is open to experimentation. A promising idea can come from well outside it.
